@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+  <!-- 剪贴板背景 -->
+  <rect x="2" y="1" width="12" height="14" rx="1" ry="1" fill="#f8f9fa" stroke="#005BAA" stroke-width="0.5"/>
+  
+  <!-- 剪贴板夹子 -->
+  <rect x="5" y="0" width="6" height="2" rx="0.5" ry="0.5" fill="#005BAA"/>
+  
+  <!-- 文本行 -->
+  <rect x="4" y="4" width="8" height="0.8" fill="#005BAA" opacity="0.3"/>
+  <rect x="4" y="6" width="6" height="0.8" fill="#005BAA" opacity="0.3"/>
+  <rect x="4" y="8" width="7" height="0.8" fill="#005BAA" opacity="0.3"/>
+  
+  <!-- "cpl" 文字 -->
+  <text x="8" y="13" font-family="Arial, sans-serif" font-size="3.5" font-weight="bold" text-anchor="middle" fill="#005BAA">cpl</text>
+</svg>
